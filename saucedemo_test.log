@@ -1,0 +1,13 @@
+2025-09-03 13:14:27,903 - INFO - [Pass] Login successful for standard_user
+2025-09-03 13:14:32,986 - INFO - 6 add to cart buttons found on the page.
+2025-09-03 13:14:34,067 - INFO - Added item 1 to cart
+2025-09-03 13:14:35,135 - INFO - Added item 2 to cart
+2025-09-03 13:14:35,171 - INFO - [Pass] Add to cart test
+2025-09-03 13:14:35,256 - INFO - [Pass] cart page opened
+2025-09-03 13:14:35,716 - INFO - [Pass] Checkout information submitted
+2025-09-03 13:14:35,802 - INFO - [Pass] Order completed successfully
+2025-09-03 13:14:35,926 - INFO - screenshot saved at :screenshots/order_complete.png
+2025-09-03 13:14:37,089 - INFO - [Pass] Logout successful
+2025-09-03 13:14:37,203 - INFO - screenshot saved at :screenshots/logout_success.png
+2025-09-03 13:14:37,451 - INFO - [Pass] Properly blocked invalid login for standard_usr
+2025-09-03 13:14:41,687 - INFO - Test suite completed
